@@ -1,0 +1,49 @@
+/* App.css */
+
+/* Define your color palette and fonts using CSS variables */
+:root {
+  --primary-color: #FF5722; /* A vibrant orange for calls to action */
+  --secondary-color: #2c3e50; /* A dark blue for text */
+  --light-gray: #ecf0f1; /* For backgrounds */
+  --white: #ffffff;
+  --font-sans: 'Roboto', sans-serif;
+  --font-serif: 'Merriweather', serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--secondary-color);
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: var(--light-gray);
+}
+
+main {
+  padding: 2rem;
+  min-height: 80vh; /* Ensures the footer stays at the bottom */
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-serif);
+}
+
+button {
+  background-color: var(--primary-color);
+  color: var(--white);
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #e64a19; /* A slightly darker shade for hover */
+}
